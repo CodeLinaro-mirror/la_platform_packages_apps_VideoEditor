@@ -23,6 +23,8 @@ import java.util.NoSuchElementException;
 import java.util.Queue;
 import java.util.concurrent.LinkedBlockingQueue;
 import java.text.SimpleDateFormat;
+import java.util.List;
+import java.io.File;
 
 import android.app.ActionBar;
 import android.app.AlertDialog;
@@ -465,6 +467,14 @@ public class VideoEditorActivity extends VideoEditorBaseActivity
         mResumed = true;
 
         if (mProject != null) {
+            List<MovieMediaItem> mMediaItems = mProject.getMediaItems();
+            for (MovieMediaItem mediaItem : mMediaItems) {
+               File mediaFile = new File(mediaItem.getFilename());
+               if(!mediaFile.exists()) {
+                   ApiService.removeMediaItem(this, mProjectPath, mediaItem.getId(),
+                                mProject.getTheme());
+               }
+            }
             mMediaLayout.onResume();
             mAudioTrackLayout.onResume();
         }
