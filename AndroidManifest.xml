@@ -10,6 +10,7 @@
 
     <application android:icon="@mipmap/ic_launcher_moviestudio"
         android:label="@string/short_app_name" android:hardwareAccelerated="true"
+        android:supportsRtl="true"
         android:largeHeap="true">
 
         <service android:name=".service.ApiService"/>

@@ -19,8 +19,8 @@
     android:orientation="vertical"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:paddingLeft="10dip"
-    android:paddingRight="10dip">
+    android:paddingStart="10dip"
+    android:paddingEnd="10dip">
 
     <EditText android:id="@+id/text_1"
         android:layout_width="match_parent"
