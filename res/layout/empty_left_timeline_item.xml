@@ -24,7 +24,7 @@
         android:layout_width="wrap_content"
         android:layout_height="@dimen/timeline_add_media_button_height"
         android:layout_marginTop="@dimen/timeline_add_media_button_top_padding"
-        android:layout_marginRight="5dip"
+        android:layout_marginEnd="5dip"
         android:src="@drawable/add_clip_big"
         android:background="@drawable/background_selector"/>
 </FrameLayout>

@@ -19,35 +19,35 @@
     android:orientation="vertical"
     android:layout_width="wrap_content"
     android:layout_height="wrap_content"
-    android:paddingLeft="10dip"
-    android:paddingRight="10dip">
+    android:paddingStart="10dip"
+    android:paddingEnd="10dip">
 
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginTop="7dip"
-        android:layout_marginLeft="5dip"
+        android:layout_marginStart="5dip"
         android:text="@string/export_dialog_movie_size"/>
 
     <Spinner android:id="@+id/export_option_size"
         android:layout_width="fill_parent"
         android:layout_height="wrap_content"
         android:layout_marginTop="7dip"
-        android:layout_marginLeft="5dip"
-        android:layout_marginRight="5dip"/>
+        android:layout_marginStart="5dip"
+        android:layout_marginEnd="5dip"/>
 
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginTop="7dip"
-        android:layout_marginLeft="5dip"
+        android:layout_marginStart="5dip"
         android:text="@string/export_dialog_movie_quality"/>
 
     <Spinner android:id="@+id/export_option_quality"
         android:layout_width="fill_parent"
         android:layout_height="wrap_content"
         android:layout_marginTop="7dip"
-        android:layout_marginLeft="5dip"
-        android:layout_marginRight="5dip"/>
+        android:layout_marginStart="5dip"
+        android:layout_marginEnd="5dip"/>
 
 </LinearLayout>
