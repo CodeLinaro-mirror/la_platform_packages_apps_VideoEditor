@@ -1489,6 +1489,14 @@ public class VideoEditorActivity extends VideoEditorBaseActivity
             mOverlayLayout.setProject(mProject);
             mAudioTrackLayout.setProject(mProject);
             mPlayheadView.setProject(mProject);
+            List<MovieMediaItem> mMediaItems = mProject.getMediaItems();
+            for (MovieMediaItem mediaItem : mMediaItems) {
+               File mediaFile = new File(mediaItem.getFilename());
+               if(!mediaFile.exists()) {
+                   ApiService.removeMediaItem(this, mProjectPath, mediaItem.getId(),
+                                mProject.getTheme());
+               }
+            }
 
             // Add the media items to the media item layout
             mMediaLayout.addMediaItems(mProject.getMediaItems());
